@@ -1,0 +1,50 @@
+{"message": "Where do I upload the documents for the scholarship?", "language": "en", "department": "fees"}
+{"message": "هل يوجد خصم عند دفع رسوم السنة كاملة مرة واحدة؟", "language": "ar", "department": "fees"}
+{"message": "بدي أغير وقت محاضرة وحدة من موادي، كيف؟", "language": "ar", "department": "registration"}
+{"message": "النت في السكن بطيء كثير.", "language": "ar", "department": "it"}
+{"message": "اسمي مش موجود بكشف توزيع القاعات.", "language": "ar", "department": "exams"}
+{"message": "كم يوم عندي لأعترض على علامتي النهائية؟", "language": "ar", "department": "exams"}
+{"message": "Is the library open during the Eid holiday?", "language": "en", "department": "library"}
+{"message": "كيف أحصل على صلاحية دخول قاعدة بيانات ScienceDirect؟", "language": "ar", "department": "library"}
+{"message": "بدي أقترح كتاب تشتريه المكتبة.", "language": "ar", "department": "library"}
+{"message": "حسابي انسرق وحدا غير كلمة السر.", "language": "ar", "department": "it"}
+{"message": "How long do I have to object to my final grade?", "language": "en", "department": "exams"}
+{"message": "هل بقدر أخلي الكتاب المستعار معي طول الفصل؟", "language": "ar", "department": "library"}
+{"message": "هل يمكنني تصوير صفحات من كتاب داخل المكتبة؟", "language": "ar", "department": "library"}
+{"message": "I can't log in to the university email from Outlook.", "language": "en", "department": "it"}
+{"message": "هل امتحان التعويضي أصعب من العادي؟", "language": "ar", "department": "exams"}
+{"message": "المودل ما بفتح على الجوال.", "language": "ar", "department": "it"}
+{"message": "انحسبت علي مادة انسحبت منها.", "language": "ar", "department": "fees"}
+{"message": "I have a doctor's note for missing the final, what now?", "language": "en", "department": "exams"}
+{"message": "My payment went through but the account still says unpaid.", "language": "en", "department": "fees"}
+{"message": "دفعت بس الحساب لسا مكتوب عليه غير مدفوع.", "language": "ar", "department": "fees"}
+{"message": "My schedule has a gap of six hours, can I move one course?", "language": "en", "department": "registration"}
+{"message": "How do I know how many credit hours I still need to graduate?", "language": "en", "department": "registration"}
+{"message": "معي تقرير طبي عن غيابي عن الامتحان النهائي، شو المطلوب؟", "language": "ar", "department": "exams"}
+{"message": "I was charged for a course I withdrew from.", "language": "en", "department": "fees"}
+{"message": "I want to suggest a book for the library to buy.", "language": "en", "department": "library"}
+{"message": "سجلت شعبة المختبر الخطأ، كيف أغيرها؟", "language": "ar", "department": "registration"}
+{"message": "هل يمكنني إضافة مادة في الأسبوع الثاني من الدوام؟", "language": "ar", "department": "registration"}
+{"message": "Is there a discount for paying the full year at once?", "language": "en", "department": "fees"}
+{"message": "The internet in the dorms is very slow.", "language": "en", "department": "it"}
+{"message": "لا أستطيع الدخول إلى البريد الجامعي من أوتلوك.", "language": "ar", "department": "it"}
+{"message": "I registered for the wrong lab section, how can I change it?", "language": "en", "department": "registration"}
+{"message": "Teams shows I am not a member of my course team.", "language": "en", "department": "it"}
+{"message": "هل مسموح أسجل نظم التشغيل والشبكات مع بعض؟", "language": "ar", "department": "registration"}
+{"message": "Are calculators allowed in the Calculus final?", "language": "en", "department": "exams"}
+{"message": "Can I keep a borrowed book for the whole semester?", "language": "en", "department": "library"}
+{"message": "Moodle doesn't load on my phone.", "language": "en", "department": "it"}
+{"message": "My name is not on the exam seating list.", "language": "en", "department": "exams"}
+{"message": "كيف أعرف كم ساعة باقي علي للتخرج؟", "language": "ar", "department": "registration"}
+{"message": "Can I pay half of the fees now and half next month?", "language": "en", "department": "fees"}
+{"message": "Can I add a course in the second week of classes?", "language": "en", "department": "registration"}
+{"message": "بقدر أدفع نص الرسوم هلأ والباقي الشهر الجاي؟", "language": "ar", "department": "fees"}
+{"message": "هل يسمح باستخدام الآلة الحاسبة في امتحان التفاضل؟", "language": "ar", "department": "exams"}
+{"message": "Am I allowed to take Operating Systems and Networks together?", "language": "en", "department": "registration"}
+{"message": "My account was hacked and someone changed my password.", "language": "en", "department": "it"}
+{"message": "How do I get access to the ScienceDirect database?", "language": "en", "department": "library"}
+{"message": "Can I print and photocopy pages in the library?", "language": "en", "department": "library"}
+{"message": "Is the makeup exam harder than the regular one?", "language": "en", "department": "exams"}
+{"message": "هل المكتبة مفتوحة في عطلة العيد؟", "language": "ar", "department": "library"}
+{"message": "أين أرفع وثائق طلب المنحة؟", "language": "ar", "department": "fees"}
+{"message": "تيمز بقول إني مش عضو في فريق المادة.", "language": "ar", "department": "it"}

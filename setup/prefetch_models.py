@@ -18,6 +18,8 @@ from transformers import AutoTokenizer
 MODELS = [
     ("Qwen/Qwen2.5-1.5B-Instruct", "Lab 01 (all parts), Lab 02 tokenizer"),
     ("sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2", "Lab 02 Part C (embeddings)"),
+    ("Qwen/Qwen2.5-0.5B", "Lab 05 (base model)"),
+    ("Qwen/Qwen2.5-0.5B-Instruct", "Lab 05 (Instruct model, fine-tuned with LoRA)"),
 ]
 # Tokenizers only (a few MB each): (Hugging Face id, used in)
 TOKENIZERS = [

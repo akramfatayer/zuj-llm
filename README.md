@@ -37,6 +37,7 @@ labs/
   lab-02-tokens-embeddings/  — Five tokenizers, fertility and cost in Arabic and English, embeddings; mini-assignment 1 brief
   lab-03-attention/          — Attention, causal mask and multi-head attention from scratch; attention heads inside Qwen2.5
   lab-04-decoding/           — Greedy, temperature, top-k and top-p written by hand; variety and repetition of each strategy; beam search; the KV cache
+  lab-05-adapting/           — Base vs. Instruct, SFT labels that count only the answer, a LoRA layer from scratch, fine-tuning a help-desk router (data/), DPO on preference pairs
 project/      — Team project brief: three phases (10 marks each), example projects and the rubric for each phase
 setup/        — Lab PC setup: requirements.txt, prefetch_models.py (downloads every model), check_lab_pc.py
 ```

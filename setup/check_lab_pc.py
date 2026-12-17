@@ -87,6 +87,15 @@ try:
 except Exception as e:
     bad(f"embedding model: {type(e).__name__}")
 
+print("\nLab 05 models (base and Instruct, Qwen2.5-0.5B)")
+for repo in [os.environ.get("LAB_BASE_MODEL", "Qwen/Qwen2.5-0.5B"), os.environ.get("LAB_CHAT_MODEL", "Qwen/Qwen2.5-0.5B-Instruct")]:
+    try:
+        AutoTokenizer.from_pretrained(repo)
+        AutoModelForCausalLM.from_pretrained(repo)
+        ok(f"{repo} loads")
+    except Exception as e:
+        bad(f"{repo}: {type(e).__name__} (run setup/prefetch_models.py)")
+
 print("\nLab model (Lab 01)")
 model_id = os.environ.get("LAB_MODEL", "Qwen/Qwen2.5-1.5B-Instruct")
 try:
