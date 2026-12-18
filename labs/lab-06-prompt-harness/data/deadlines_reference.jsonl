@@ -1,0 +1,40 @@
+{"language": "en", "text": "The deadline for dropping a course without a fail grade is 15 January 2027.", "expected": "2027-01-15"}
+{"language": "en", "text": "Please submit your graduation project proposal by March 3, 2027.", "expected": "2027-03-03"}
+{"language": "en", "text": "Scholarship applications close on 28/02/2027 at midnight.", "expected": "2027-02-28"}
+{"language": "en", "text": "Reminder: Lab 06 reports are due Sunday, 7 February 2027.", "expected": "2027-02-07"}
+{"language": "en", "text": "Registration for the summer semester runs until the 2nd of June 2027.", "expected": "2027-06-02"}
+{"language": "en", "text": "Fees for the second semester must be paid no later than 2027-02-14.", "expected": "2027-02-14"}
+{"language": "en", "text": "Library books borrowed this term must be returned by Dec 30, 2026.", "expected": "2026-12-30"}
+{"language": "en", "text": "Objections to final grades are accepted until 9 Jan 2027.", "expected": "2027-01-09"}
+{"language": "en", "text": "The workshop is on 20 January 2027; register for it before 12 January 2027.", "expected": "2027-01-12"}
+{"language": "en", "text": "Exams start on 3 January 2027, and the deadline to request a makeup exam is 18 January 2027.", "expected": "2027-01-18"}
+{"language": "en", "text": "Classes resume on 7 February 2027. Late registration ends on 11 February 2027.", "expected": "2027-02-11"}
+{"language": "en", "text": "The seminar took place on 2 December 2026, and slides must be uploaded by 5 December 2026.", "expected": "2026-12-05"}
+{"language": "en", "text": "The library will be open from 8:00 to 18:00 during the exam period.", "expected": "NONE"}
+{"language": "en", "text": "Congratulations to the robotics team on winning the national competition!", "expected": "NONE"}
+{"language": "en", "text": "Please submit your forms as soon as possible.", "expected": "NONE"}
+{"language": "en", "text": "The deadline for the project will be announced next week.", "expected": "NONE"}
+{"language": "en", "text": "Abstracts for the student conference are due on the twenty-first of April, 2027.", "expected": "2027-04-21"}
+{"language": "en", "text": "Course evaluation forms must be completed before 1 May 2027.", "expected": "2027-05-01"}
+{"language": "en", "text": "Submit the internship report by Thursday, 10 June 2027.", "expected": "2027-06-10"}
+{"language": "en", "text": "Applications for the exchange programme: 31 March 2027 is the last day.", "expected": "2027-03-31"}
+{"language": "ar", "text": "آخر موعد لسحب المواد هو 15 كانون الثاني 2027.", "expected": "2027-01-15"}
+{"language": "ar", "text": "يرجى تسليم مقترح مشروع التخرج قبل 3 آذار 2027.", "expected": "2027-03-03"}
+{"language": "ar", "text": "تُغلق طلبات المنح يوم 28 شباط 2027 عند منتصف الليل.", "expected": "2027-02-28"}
+{"language": "ar", "text": "تذكير: موعد تسليم تقارير المختبر 6 هو يوم الأحد 7 شباط 2027.", "expected": "2027-02-07"}
+{"language": "ar", "text": "يستمر التسجيل للفصل الصيفي حتى 2 حزيران 2027.", "expected": "2027-06-02"}
+{"language": "ar", "text": "يجب دفع رسوم الفصل الثاني في موعد أقصاه 14 شباط 2027.", "expected": "2027-02-14"}
+{"language": "ar", "text": "آخر موعد لإعادة كتب المكتبة ٣٠/١٢/٢٠٢٦.", "expected": "2026-12-30"}
+{"language": "ar", "text": "تُقبل الاعتراضات على العلامات النهائية حتى 9 يناير 2027.", "expected": "2027-01-09"}
+{"language": "ar", "text": "الموعد النهائي لتقديم طلبات التبادل الطلابي 31/3/2027.", "expected": "2027-03-31"}
+{"language": "ar", "text": "يرجى تعبئة نماذج تقييم المواد قبل الأول من أيار 2027.", "expected": "2027-05-01"}
+{"language": "ar", "text": "تُعقد الورشة في 20 كانون الثاني 2027، والتسجيل لها قبل 12 كانون الثاني 2027.", "expected": "2027-01-12"}
+{"language": "ar", "text": "تبدأ الامتحانات في 3 كانون الثاني 2027، وآخر موعد لطلب الامتحان التعويضي 18 كانون الثاني 2027.", "expected": "2027-01-18"}
+{"language": "ar", "text": "يبدأ الدوام في 7 شباط 2027، وينتهي التسجيل المتأخر في 11 شباط 2027.", "expected": "2027-02-11"}
+{"language": "ar", "text": "يا جماعة آخر يوم لتسليم التقرير 10 حزيران 2027، لا تنسوا.", "expected": "2027-06-10"}
+{"language": "ar", "text": "بدكم تسجلوا بالمؤتمر؟ الملخصات لازم توصل قبل 21 نيسان 2027.", "expected": "2027-04-21"}
+{"language": "ar", "text": "تذكير للطلاب: آخر موعد للاعتراض على العلامات 9 كانون الثاني 2027.", "expected": "2027-01-09"}
+{"language": "ar", "text": "ستفتح المكتبة من الساعة 8 صباحاً حتى 6 مساءً خلال فترة الامتحانات.", "expected": "NONE"}
+{"language": "ar", "text": "مبروك لفريق الروبوتات فوزه في المسابقة الوطنية!", "expected": "NONE"}
+{"language": "ar", "text": "يرجى تسليم النماذج بأسرع وقت ممكن.", "expected": "NONE"}
+{"language": "ar", "text": "سيُعلن عن موعد تسليم المشروع الأسبوع القادم.", "expected": "NONE"}

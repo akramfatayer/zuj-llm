@@ -1,0 +1,30 @@
+{"language": "en", "question": "A student takes 15 credit hours at 45 JD per hour, plus a 20 JD registration fee. How much does the student pay in JD?", "answer": 695}
+{"language": "en", "question": "A lab has 8 rows of 6 computers. 7 computers are broken. How many computers work?", "answer": 41}
+{"language": "en", "question": "A bus leaves Irbid with 40 students. 12 get off in Jerash and 5 get on. How many students arrive in Amman?", "answer": 33}
+{"language": "en", "question": "Sara read 18 pages on Monday and twice as many on Tuesday. The book has 100 pages. How many pages are left?", "answer": 46}
+{"language": "en", "question": "A course has 3 quizzes of 10 marks, a project of 30 marks and a final of 40 marks. What is the total number of marks?", "answer": 100}
+{"language": "en", "question": "Ahmad buys 3 notebooks at 2 JD each and a calculator at 15 JD. He pays with a 50 JD note. How much change does he get?", "answer": 29}
+{"language": "en", "question": "A team of 4 students splits a 120 JD bill equally, but one student pays an extra 6 JD for a drink. How much does that student pay in total?", "answer": 36}
+{"language": "en", "question": "A model reads 250 tokens per second. How many tokens does it read in 3 minutes?", "answer": 45000}
+{"language": "en", "question": "There are 52 students. Each group has 4 students. How many groups are there?", "answer": 13}
+{"language": "en", "question": "A printer prints 30 pages per minute. How many minutes does it take to print 7 copies of a 60-page report?", "answer": 14}
+{"language": "en", "question": "Omar is 4 years older than his sister. Together they are 30 years old. How old is Omar?", "answer": 17}
+{"language": "en", "question": "A parking lot has 120 spaces. 85 are taken in the morning, 20 cars leave at noon and 32 arrive. How many spaces are free?", "answer": 23}
+{"language": "en", "question": "A shop sells pens in packs of 12. A class of 70 students needs one pen each. How many packs must the teacher buy?", "answer": 6}
+{"language": "en", "question": "A tank holds 500 litres. It loses 15 litres a day. How many litres are left after 3 weeks?", "answer": 185}
+{"language": "en", "question": "A student scores 72, 85 and 90 on three exams. What score is needed on a fourth exam for an average of 85?", "answer": 93}
+{"language": "ar", "question": "يسجّل طالب 15 ساعة معتمدة بسعر 45 ديناراً للساعة، إضافة إلى رسوم تسجيل 20 ديناراً. كم ديناراً يدفع الطالب؟", "answer": 695}
+{"language": "ar", "question": "في مختبر 8 صفوف في كل صف 6 حواسيب، منها 7 حواسيب معطّلة. كم حاسوباً يعمل؟", "answer": 41}
+{"language": "ar", "question": "انطلقت حافلة من إربد وفيها 40 طالباً، نزل 12 في جرش وصعد 5. كم طالباً وصل إلى عمّان؟", "answer": 33}
+{"language": "ar", "question": "قرأت سارة 18 صفحة يوم الاثنين وضعف ذلك يوم الثلاثاء. في الكتاب 100 صفحة. كم صفحة بقيت؟", "answer": 46}
+{"language": "ar", "question": "في مادة 3 اختبارات قصيرة كل منها من 10 علامات، ومشروع من 30 علامة، وامتحان نهائي من 40 علامة. كم مجموع العلامات؟", "answer": 100}
+{"language": "ar", "question": "اشترى أحمد 3 دفاتر بسعر ديناران للدفتر وآلة حاسبة بـ 15 ديناراً، ودفع ورقة من فئة 50 ديناراً. كم الباقي؟", "answer": 29}
+{"language": "ar", "question": "يتقاسم 4 طلاب فاتورة قيمتها 120 ديناراً بالتساوي، لكن أحدهم دفع 6 دنانير إضافية ثمن مشروب. كم دفع هذا الطالب إجمالاً؟", "answer": 36}
+{"language": "ar", "question": "يقرأ نموذج 250 رمزاً في الثانية. كم رمزاً يقرأ في 3 دقائق؟", "answer": 45000}
+{"language": "ar", "question": "في الصف 52 طالباً، وفي كل مجموعة 4 طلاب. كم مجموعة هناك؟", "answer": 13}
+{"language": "ar", "question": "تطبع طابعة 30 صفحة في الدقيقة. كم دقيقة تحتاج لطباعة 7 نسخ من تقرير من 60 صفحة؟", "answer": 14}
+{"language": "ar", "question": "عمر أكبر من أخته بـ 4 سنوات، ومجموع عمريهما 30 سنة. كم عمر عمر؟", "answer": 17}
+{"language": "ar", "question": "في موقف سيارات 120 مكاناً، شُغل 85 منها صباحاً، ثم غادرت 20 سيارة عند الظهر ووصلت 32. كم مكاناً بقي فارغاً؟", "answer": 23}
+{"language": "ar", "question": "يبيع متجر الأقلام في علب من 12 قلماً. يحتاج صف من 70 طالباً قلماً لكل طالب. كم علبة يجب أن يشتري المعلم؟", "answer": 6}
+{"language": "ar", "question": "يتسع خزان لـ 500 لتر، ويفقد 15 لتراً كل يوم. كم لتراً يبقى بعد 3 أسابيع؟", "answer": 185}
+{"language": "ar", "question": "حصل طالب على 72 و85 و90 في ثلاثة امتحانات. كم علامة يحتاج في امتحان رابع ليصبح معدله 85؟", "answer": 93}

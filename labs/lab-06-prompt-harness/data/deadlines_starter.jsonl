@@ -1,0 +1,12 @@
+{"language": "en", "text": "The deadline to apply for graduation is 20 March 2027.", "expected": "2027-03-20"}
+{"language": "en", "text": "Assignment 2 is due on April 4, 2027 at 23:59.", "expected": "2027-04-04"}
+{"language": "en", "text": "The midterm is on 15 November 2026; bring your student card.", "expected": "NONE"}
+{"language": "en", "text": "Submit the team registration form by 10/12/2026.", "expected": "2026-12-10"}
+{"language": "en", "text": "The orientation day was on 1 October 2026. Feedback forms are due 8 October 2026.", "expected": "2026-10-08"}
+{"language": "en", "text": "The cafeteria menu has changed.", "expected": "NONE"}
+{"language": "ar", "text": "آخر موعد للتقدّم بطلب التخرج 20 آذار 2027.", "expected": "2027-03-20"}
+{"language": "ar", "text": "يُسلَّم الواجب الثاني في 4 نيسان 2027 الساعة 23:59.", "expected": "2027-04-04"}
+{"language": "ar", "text": "الامتحان النصفي في 15 تشرين الثاني 2026، أحضروا البطاقة الجامعية.", "expected": "NONE"}
+{"language": "ar", "text": "سلّموا نموذج تسجيل الفريق بحلول ١٠/١٢/٢٠٢٦.", "expected": "2026-12-10"}
+{"language": "ar", "text": "كان يوم التعريف في 1 تشرين الأول 2026، ونماذج التغذية الراجعة مطلوبة في 8 تشرين الأول 2026.", "expected": "2026-10-08"}
+{"language": "ar", "text": "تغيّرت قائمة طعام الكافتيريا.", "expected": "NONE"}

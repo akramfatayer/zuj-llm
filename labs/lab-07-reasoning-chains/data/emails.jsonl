@@ -1,0 +1,12 @@
+{"language": "en", "email": "Hello, I could not pay my fees online and the deadline is 14 February 2027. Can I pay at the bank instead?", "deadline": "2027-02-14", "department": "fees"}
+{"language": "en", "email": "Hi, I missed the makeup exam request deadline (18 January 2027) because I was ill. What can I do?", "deadline": "2027-01-18", "department": "exams"}
+{"language": "en", "email": "Dear help desk, Moodle shows an error when I upload my report, and it is due 7 February 2027.", "deadline": "2027-02-07", "department": "it"}
+{"language": "en", "email": "Can I still drop Database Systems? I read that the deadline is 15 January 2027.", "deadline": "2027-01-15", "department": "registration"}
+{"language": "en", "email": "I need to renew two library books before 30 December 2026. How do I do it online?", "deadline": "2026-12-30", "department": "library"}
+{"language": "en", "email": "Hello, I would like to know how to change my lab section.", "deadline": "NONE", "department": "registration"}
+{"language": "ar", "email": "مرحباً، لم أستطع دفع الرسوم عبر الإنترنت وآخر موعد 14 شباط 2027. هل يمكنني الدفع في البنك؟", "deadline": "2027-02-14", "department": "fees"}
+{"language": "ar", "email": "فاتني موعد طلب الامتحان التعويضي (18 كانون الثاني 2027) لأنني كنت مريضاً. ماذا أفعل؟", "deadline": "2027-01-18", "department": "exams"}
+{"language": "ar", "email": "المودل بيطلعلي خطأ لما أرفع التقرير، والتسليم 7 شباط 2027.", "deadline": "2027-02-07", "department": "it"}
+{"language": "ar", "email": "هل ما زال بإمكاني سحب مادة قواعد البيانات؟ قرأت أن آخر موعد 15 كانون الثاني 2027.", "deadline": "2027-01-15", "department": "registration"}
+{"language": "ar", "email": "بدي أجدد كتابين من المكتبة قبل 30 كانون الأول 2026، كيف بعمل هيك أونلاين؟", "deadline": "2026-12-30", "department": "library"}
+{"language": "ar", "email": "مرحباً، أريد أن أعرف كيف أغيّر شعبة المختبر.", "deadline": "NONE", "department": "registration"}
